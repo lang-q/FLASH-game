@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<application xmlns="http://ns.adobe.com/air/application/33.1">
+
+<id>com.flipline.papasfreezeriadeluxe</id>
+
+<versionNumber>1.0.3</versionNumber>
+<versionLabel>1.0.3</versionLabel>
+
+<filename>Papa's Freezeria Deluxe</filename>
+<description/>
+<name>Papa's Freezeria Deluxe</name>
+
+<supportedProfiles>desktop extendedDesktop</supportedProfiles>
+
+<!-- Use the dedicated GPU/video card.  Remove the line below to use the default. -->
+<gpuPreference>discrete</gpuPreference>
+
+<copyright>Copyright (C) 2023 Flipline IDS LLC. All Rights Reserved.</copyright>
+
+<initialWindow>
+
+	<title>Papa's Freezeria Deluxe</title> 
+	<content>Data/assets/Main.assets</content>
+	<systemChrome>standard</systemChrome>
+	<transparent>false</transparent>
+	<visible>true</visible>
+	<fullScreen>true</fullScreen>
+
+	<!-- Can set to "direct" instead of "gpu" for better mouse sampling/sensitivity, though it may have performance issues at 4K -->
+	<renderMode>gpu</renderMode>
+
+	<!-- Allow lower resolutions for Desktop -->
+	<allowLowQuality>true</allowLowQuality>
+
+	<!-- Window Management -->
+	<resizable>false</resizable>
+	<minimizable>true</minimizable>
+        <maximizable>true</maximizable>
+
+	<!-- Resolution -->
+	<requestedDisplayResolution>high</requestedDisplayResolution>
+
+</initialWindow>
+
+<supportedLanguages>en</supportedLanguages>
+
+<icon>
+	<image16x16>Data/icons/DX_16.png</image16x16>
+	<image32x32>Data/icons/DX_32.png</image32x32>
+	<image36x36>Data/icons/DX_36.png</image36x36>
+	<image48x48>Data/icons/DX_48.png</image48x48>
+	<image72x72>Data/icons/DX_72.png</image72x72>
+	<image96x96>Data/icons/DX_96.png</image96x96>
+	<image114x114>Data/icons/DX_114.png</image114x114>
+	<image128x128>Data/icons/DX_128.png</image128x128>
+	<image256x256>Data/icons/DX_256.png</image256x256>
+</icon>
+
+<!-- Use DirectX / Direct3D 9 (enable if needed) -->
+<!-- <windows><maxD3D>9</maxD3D></windows> -->
+  
+			
+<customUpdateUI>false</customUpdateUI>
+<allowBrowserInvocation>false</allowBrowserInvocation>
+
+<!-- Steamworks API -->
+<extensions>
+	<extensionID>com.amanitadesign.steam.FRESteamWorks</extensionID>
+</extensions>
+
+</application>
